@@ -20,8 +20,6 @@ void df(Trienode* trie)
         trie->dsearchall(buffer,0);
         free(buffer);
     }
-    token2=NULL;
-    free(token2);
 }
 
 int tf(char* token,Trienode* trie)
@@ -46,8 +44,8 @@ int tf(char* token,Trienode* trie)
     token2=strtok(NULL," \t\n");
     if(token2==NULL)
     {
-        free(token2);
         return -1;
     }
     cout<<id<<" "<<token2<<" "<<trie->tfsearchword(id,token2,0)<<endl;
+    return 1;
 }

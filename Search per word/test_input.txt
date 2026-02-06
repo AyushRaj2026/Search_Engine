@@ -1,0 +1,6 @@
+/df
+/df wolf
+/tf 1 wolf
+/tf 2 the
+/tf 5 sheep
+/exit

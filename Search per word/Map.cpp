@@ -36,6 +36,5 @@ int Mymap::insert(char* line,int i)
     while(end!=0 && token[end]==' ')
         token[end--]='\0';
     strcpy(documents[i],token);
-    token=NULL;
-    free(token);
+    return 1;
 }
